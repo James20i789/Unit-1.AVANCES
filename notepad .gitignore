@@ -1,0 +1,12 @@
+# Carpetas generadas por NetBeans
+build/
+dist/
+
+# Configuración privada de NetBeans
+nbproject/private/
+
+# Archivos compilados Java
+*.class
+
+# Logs
+*.log
