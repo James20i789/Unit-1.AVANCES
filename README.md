@@ -7,7 +7,7 @@
     </td>
     <td valign="middle">
       <strong><code>@author JamesRios</code></strong><br>
-       Programador en formaciób | Autor de este proyecto | <strong> Unit 01.AVANCES - Laboratorio </strong>.
+       Programador en formación | Autor de este proyecto | <strong> Unit 01.AVANCES - Laboratorio </strong>.
       <br><br>
       <a href="https://github.com/James20i789">@James20i789</a> · <a href="https://www.instagram.com/jamechouu.rs__/">Instagram</a> · <a href="https://web.facebook.com/james.alfredo.3979489/">Facebook</a>
     </td>
